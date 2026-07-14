@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Love Check ❤️</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div id="background">
+        <div class="orb orb1"></div>
+        <div class="orb orb2"></div>
+        <div class="orb orb3"></div>
+    </div>
+
+    <!-- Floating Hearts -->
+    <div id="hearts"></div>
+
+    <main class="container">
+
+        <section class="glass-card">
+
+            <p class="mini-title">
+                A LITTLE LOVE CHECK ❤️
+            </p>
+
+            <h1>
+                Answer to unlock our story
+            </h1>
+
+            <p class="question">
+                Tell me the name of the most special person in my life.
+            </p>
+
+            <input
+                type="text"
+                id="answer"
+                placeholder="Type your answer..."
+                autocomplete="off">
+            <button id="unlockBtn" onclick="checkAnswer()">
+    Unlock ❤️
+</button>
+            
+
+            <p id="message"></p>
+
+        </section>
+        <div id="memory-game" style="display:none;">
+    <h2>💖 Match Our Memories 💖</h2>
+    <div id="game-board"></div>
+</div>
+<!-- Slideshow -->
+<div id="slideshow" style="display:none;">
+
+    <img id="slide-image" src="assets/photos/1.jpg" alt="Our Memory">
+
+</div>
+
+<audio id="bgMusic" loop>
+    <source src="assets/music/bg-music.mp3" type="audio/mpeg">
+</audio>
+<div id="proposal-page" style="display:none;">
+    <h1>❤️ For You ❤️</h1>
+
+    <p id="love-letter">
+        This is where our beautiful story continues...
+    </p>
+
+    <button onclick="showFinalMessage()">
+        Continue ❤️
+    </button>
+</div>
+    </main>
+
+    <script src="js/app.js"></script>
+    <script src="js/questions.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/proposal.js"></script>
+    <script src="js/effects.js"></script>
+
+</body>
+
+</html>
